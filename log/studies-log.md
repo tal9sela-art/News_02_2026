@@ -15,10 +15,16 @@
 | 2026-11 | פסיכולוגיה של הבריאות | Nature Human Behaviour | Algorithm-assisted personalized risk communication to encourage flu vaccination in the USA: Three randomized field trials | Rosenbaum, G. M., Goren, A., Shermohammed, M., Wolk, D. M., Tice, A. M., Doyle, J. J., Meyer, M. N., & Chabris, C. F. (2026). *Nature Human Behaviour*. Advance online publication. | https://doi.org/10.1038/s41562-026-02603-4 |
 | 2026-11 | קוגניציה והתפתחות מוסרית | Nature Human Behaviour | Stable intuition and the rise of deliberative prosociality in childhood | Margoni, F., Nava, F., Sotis, C., Levy, M. R., Capraro, V., & Nava, E. (2026). *Nature Human Behaviour, 10*(9), 1686–1697. | https://doi.org/10.1038/s41562-026-02487-4 |
 | 2026-11 | פסיכולוגיה קוגניטיבית (גאווה מקומית, ד"ר תאתיאנה חאתוקאי) | Canadian Journal of Experimental Psychology | Embodied attention: Going beyond the office worker posture | Hatukai, T., & Fischer, M. H. (2026). Embodied attention: Going beyond the office worker posture. *Canadian Journal of Experimental Psychology / Revue canadienne de psychologie expérimentale*. Advance online publication. (לא בגישה חופשית, גישה דרך הספרייה) | https://doi.org/10.1037/cep0000408 |
+| 2026-12 | פסיכולוגיה ביולוגית ושינה | Sleep | The effects of a multimodal intervention for optimizing sleep and internalizing symptoms in young adults during British Army Infantry basic training | Rawcliffe, A. J., Martin, H., Ratna, E., Salt, B., Weaver, J., & Roberts, A. (2026). *Sleep, 49*(12), Article zsag263. | https://doi.org/10.1093/sleep/zsag263 |
+| 2026-12 | פסיכולוגיה קוגניטיבית | Communications Psychology | High-level prediction of continuous speech during mind-wandering | Chen, G. R., Finkelstein, R., Goldstein, A., Hassin, R. R., & Deouell, L. Y. (2026). *Communications Psychology, 4*. | https://doi.org/10.1038/s44271-026-00518-4 |
+| 2026-12 | פסיכולוגיה חברתית | Communications Psychology | Communicating social perspective taking creates common ground and improves relational perceptions | Hwangpo, L. L., Shepard, L. R., Nehring, L., Mu, N., Cornwall, K. J., & Gehlbach, H. (2026). *Communications Psychology, 4*. | https://doi.org/10.1038/s44271-026-00520-w |
+| 2026-12 | פסיכולוגיה התפתחותית | Child Development | Teacher-student relationships and adult outcomes: Developmental cascades via childhood executive function and behavioral dysregulation | Ahmed, S. F., Koepp, A., & Vandell, D. L. (2026). *Child Development, 97*(6), 2059–2074. | https://doi.org/10.1093/chidev/aacag080 |
+| 2026-12 | פסיכולוגיה קלינית ומניעה | BMJ Mental Health | Longer term impact of universal school-based mindfulness training ... 2-year follow-up in the MYRIAD cluster randomised controlled trial | Jones, B., Ball, S., … Kuyken, W. (2026). *BMJ Mental Health, 29*(1). | https://doi.org/10.1136/bmjment-2026-303016 |
 
 ## כתבי עת שכבר הופיעו (לגיוון)
 
 הכלל: לכל היותר שני מחקרים מאותו כתב עת בכל ניוזלטר.
 
 - Nature Human Behaviour: 5 מחקרים (1 בפברואר, 4 בנובמבר). כתב עת מצוין, ואפשר להמשיך לכלול ממנו מחקר אחד או שניים בכל ניוזלטר.
-- JAMA Psychiatry, Nature Machine Intelligence, Nature Neuroscience, Nature Medicine, OMEGA, Canadian Journal of Experimental Psychology: מחקר אחד כל אחד.
+- Communications Psychology: 2 מחקרים (דצמבר 2026).
+- JAMA Psychiatry, Nature Machine Intelligence, Sleep, Child Development, BMJ Mental Health, Nature Neuroscience, Nature Medicine, OMEGA, Canadian Journal of Experimental Psychology: מחקר אחד כל אחד.
